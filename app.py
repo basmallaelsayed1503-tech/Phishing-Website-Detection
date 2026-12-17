@@ -167,8 +167,8 @@ if page == "🏠 Home":
 
     if IMAGE_FILE.exists():
 
-       st.image(
-    r"D:\خلفياتى\phishcat.jpg.jpg",
+     st.image(
+    str(IMAGE_FILE),
     width=450
 )
         
